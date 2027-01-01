@@ -116,7 +116,7 @@ Git commit flags:
   -b, --git-branch            Branch name
       --git-commit-user       Commit author username
       --git-commit-email      Commit author email
-      --git-remote-name       Remote repo name, defualt is origin
+      --git-remote-name       Remote repo name, default is origin
       --git-remote-url        Remote repo URL
 
 Archivate flags:
